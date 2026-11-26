@@ -358,21 +358,32 @@ curl -X POST http://127.0.0.1:8000/api/optimizar \
 
 ### GitHub Pages (modo offline, recomendado para la entrega)
 
-El flujo incluido en `.github/workflows/pages.yml` compila el frontend en modo
-`singlefile` y publica `frontend/dist-offline`:
+El sitio público de este proyecto se publica desde la rama `gh-pages`, que contiene
+únicamente el `index.html` autocontenido generado por `npm run build:offline`.
+El código fuente completo vive en `main`.
 
-1. Subir el repositorio a GitHub.
-2. En **Settings → Pages**, seleccionar **GitHub Actions** como origen.
-3. Hacer push a `main`. El workflow construye y publica el sitio.
-4. La aplicación funciona sin backend: el motor TypeScript se ejecuta en el navegador.
-
-También se puede publicar manualmente:
+Para republicar después de un cambio en el frontend:
 
 ```bash
 cd frontend
 npm run build:offline
-# publicar el contenido de dist-offline/
+cd ..
+git checkout gh-pages
+cp frontend/dist-offline/index.html index.html
+git add index.html
+git commit -m "Actualizar sitio offline"
+git push origin gh-pages
+git checkout main
 ```
+
+En **Settings → Pages** el origen debe ser **Deploy from a branch**, rama `gh-pages`,
+carpeta `/ (root)`. La aplicación funciona sin backend: el motor TypeScript se ejecuta
+en el navegador.
+
+El archivo `.github/workflows/pages.yml` se conserva en la carpeta local como alternativa
+de CI (compila y publica automáticamente). No está incluido en el repositorio remoto porque
+el token de publicación no tiene el permiso `workflow`; si se habilita ese permiso, basta
+con hacer `git add -f .github/workflows/pages.yml` y hacer push para activarlo.
 
 ### Vercel (full stack, opcional)
 
@@ -438,7 +449,7 @@ segip-agente/
 │   ├── catalogo.json
 │   └── parity_fixture.json
 ├── docs/                     # capturas para la entrega
-├── .github/workflows/pages.yml
+├── .github/workflows/pages.yml   # alternativa de CI (solo local)
 ├── api/index.py              # entrada serverless para Vercel
 ├── vercel.json
 └── README.md

@@ -169,7 +169,6 @@ export default function App() {
 
   const onMetodologia = () => {
     setVista('metodologia')
-    if (resultado) setRespuesta((r) => r)
   }
 
   const onExportarJSON = () => {
