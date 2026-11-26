@@ -1,0 +1,4384 @@
+{
+  "casos": [
+    {
+      "nombre": "Categoría P, Zona Sur, sin requisitos, equilibrado",
+      "perfil": {
+        "nombre": "Hernán Laruta",
+        "edad": 20,
+        "ci_vigente": true,
+        "categoria": "P",
+        "zona": "zona_sur",
+        "requisitos": {
+          "medico": false,
+          "autoescuela": false,
+          "antecedentes": false,
+          "deposito": false
+        },
+        "prioridad": "equilibrado"
+      },
+      "config": {
+        "poblacion": 8,
+        "generaciones": 20,
+        "pc": 0.8,
+        "pm": 0.12,
+        "modelo": "estado_fijo",
+        "semilla": 7
+      },
+      "esperado": {
+        "validacion_habilitado": true,
+        "mejor": {
+          "cromosoma": "100100100110",
+          "genes": [
+            {
+              "gen": 1,
+              "nombre": "Secuencia previa",
+              "bits": "10",
+              "valor": 2,
+              "etiqueta": "Autoescuela → Médico → Antecedentes → Banco"
+            },
+            {
+              "gen": 2,
+              "nombre": "Sede SEGIP",
+              "bits": "01",
+              "valor": 1,
+              "etiqueta": "San Pedro — Av. 20 de Octubre, Edif. Mollinedo"
+            },
+            {
+              "gen": 3,
+              "nombre": "Franja horaria",
+              "bits": "00",
+              "valor": 0,
+              "etiqueta": "07:00 – 09:00"
+            },
+            {
+              "gen": 4,
+              "nombre": "Modalidad de pago",
+              "bits": "10",
+              "valor": 2,
+              "etiqueta": "Pago QR SEGIP (UNImóvil Plus)"
+            },
+            {
+              "gen": 5,
+              "nombre": "Preparación de conducción",
+              "bits": "01",
+              "valor": 1,
+              "etiqueta": "Curso práctico básico en autoescuela"
+            },
+            {
+              "gen": 6,
+              "nombre": "Revisión documental",
+              "bits": "10",
+              "valor": 2,
+              "etiqueta": "Verificación completa de los 5 requisitos"
+            }
+          ],
+          "fitness": 92.4,
+          "subpuntajes": {
+            "C": 100.0,
+            "T": 85.1,
+            "E": 96.5,
+            "A": 83.1
+          },
+          "penalizacion": 0.0,
+          "valido": true,
+          "invalidos": [],
+          "ruleta": 12.58
+        },
+        "historial": [
+          {
+            "generacion": 0,
+            "max": 88.8,
+            "promedio": 35.0,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "000000101111",
+                "fitness": 31.2,
+                "ruleta": 11.15
+              },
+              {
+                "cromosoma": "000011111101",
+                "fitness": 1.0,
+                "ruleta": 0.36
+              },
+              {
+                "cromosoma": "111110100001",
+                "fitness": 8.3,
+                "ruleta": 2.9699999999999998
+              },
+              {
+                "cromosoma": "101100101111",
+                "fitness": 30.3,
+                "ruleta": 10.83
+              },
+              {
+                "cromosoma": "100001010111",
+                "fitness": 88.5,
+                "ruleta": 31.630000000000003
+              },
+              {
+                "cromosoma": "011001111101",
+                "fitness": 1.0,
+                "ruleta": 0.36
+              },
+              {
+                "cromosoma": "011101110101",
+                "fitness": 30.7,
+                "ruleta": 10.97
+              },
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 31.74
+              }
+            ],
+            "operacion": null
+          },
+          {
+            "generacion": 1,
+            "max": 89.0,
+            "promedio": 56.6,
+            "min": 8.3,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "000000101111",
+                "fitness": 31.2,
+                "ruleta": 6.890000000000001
+              },
+              {
+                "cromosoma": "111110100001",
+                "fitness": 8.3,
+                "ruleta": 1.83
+              },
+              {
+                "cromosoma": "101100101111",
+                "fitness": 30.3,
+                "ruleta": 6.69
+              },
+              {
+                "cromosoma": "100001010111",
+                "fitness": 88.5,
+                "ruleta": 19.55
+              },
+              {
+                "cromosoma": "011101110101",
+                "fitness": 30.7,
+                "ruleta": 6.779999999999999
+              },
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 19.619999999999997
+              },
+              {
+                "cromosoma": "001111000011",
+                "fitness": 85.8,
+                "ruleta": 18.96
+              },
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 19.66
+              }
+            ],
+            "operacion": {
+              "padre1": "001111010110",
+              "padre2": "100001010111",
+              "corte": 7,
+              "hijo1_base": "001111010111",
+              "hijo2_base": "100001010110",
+              "hijo1": "001111000011",
+              "hijo2": "100100010100",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 8,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 10,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 4,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 6,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 11,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                88.8,
+                88.5
+              ],
+              "fitness_hijos": [
+                85.8,
+                89.0
+              ]
+            }
+          },
+          {
+            "generacion": 2,
+            "max": 90.4,
+            "promedio": 66.9,
+            "min": 30.6,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "000000101111",
+                "fitness": 31.2,
+                "ruleta": 5.83
+              },
+              {
+                "cromosoma": "100001010111",
+                "fitness": 88.5,
+                "ruleta": 16.54
+              },
+              {
+                "cromosoma": "011101110101",
+                "fitness": 30.7,
+                "ruleta": 5.74
+              },
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 16.6
+              },
+              {
+                "cromosoma": "001111000011",
+                "fitness": 85.8,
+                "ruleta": 16.04
+              },
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 16.64
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 16.9
+              },
+              {
+                "cromosoma": "011111110100",
+                "fitness": 30.6,
+                "ruleta": 5.720000000000001
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010100",
+              "padre2": "001111010110",
+              "corte": 6,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "001111010100",
+              "hijo1": "100100010110",
+              "hijo2": "011111110100",
+              "mutaciones": [
+                {
+                  "individuo": 2,
+                  "bit": 2,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                89.0,
+                88.8
+              ],
+              "fitness_hijos": [
+                90.4,
+                30.6
+              ]
+            }
+          },
+          {
+            "generacion": 3,
+            "max": 90.4,
+            "promedio": 66.7,
+            "min": 27.5,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "000000101111",
+                "fitness": 31.2,
+                "ruleta": 5.85
+              },
+              {
+                "cromosoma": "100001010111",
+                "fitness": 88.5,
+                "ruleta": 16.580000000000002
+              },
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 16.64
+              },
+              {
+                "cromosoma": "001111000011",
+                "fitness": 85.8,
+                "ruleta": 16.080000000000002
+              },
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 16.68
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 16.94
+              },
+              {
+                "cromosoma": "100010011100",
+                "fitness": 27.5,
+                "ruleta": 5.15
+              },
+              {
+                "cromosoma": "101100110110",
+                "fitness": 32.5,
+                "ruleta": 6.09
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010100",
+              "corte": 6,
+              "hijo1_base": "100100010100",
+              "hijo2_base": "100100010110",
+              "hijo1": "100010011100",
+              "hijo2": "101100110110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 4,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 9,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 3,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                89.0
+              ],
+              "fitness_hijos": [
+                27.5,
+                32.5
+              ]
+            }
+          },
+          {
+            "generacion": 4,
+            "max": 90.4,
+            "promedio": 81.9,
+            "min": 32.5,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "100001010111",
+                "fitness": 88.5,
+                "ruleta": 13.51
+              },
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 13.559999999999999
+              },
+              {
+                "cromosoma": "001111000011",
+                "fitness": 85.8,
+                "ruleta": 13.1
+              },
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 13.59
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.8
+              },
+              {
+                "cromosoma": "101100110110",
+                "fitness": 32.5,
+                "ruleta": 4.96
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 13.709999999999999
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 13.76
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010100",
+              "corte": null,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010100",
+              "hijo1": "100110010110",
+              "hijo2": "100100010111",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 11,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                89.0
+              ],
+              "fitness_hijos": [
+                89.8,
+                90.1
+              ]
+            }
+          },
+          {
+            "generacion": 5,
+            "max": 90.4,
+            "promedio": 72.1,
+            "min": 7.2,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "100001010111",
+                "fitness": 88.5,
+                "ruleta": 15.34
+              },
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 15.39
+              },
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 15.430000000000001
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 15.669999999999998
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 15.569999999999999
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 15.62
+              },
+              {
+                "cromosoma": "110101010101",
+                "fitness": 7.2,
+                "ruleta": 1.25
+              },
+              {
+                "cromosoma": "100100110101",
+                "fitness": 33.1,
+                "ruleta": 5.74
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010111",
+              "corte": 4,
+              "hijo1_base": "100100010111",
+              "hijo2_base": "100100010110",
+              "hijo1": "110101010101",
+              "hijo2": "100100110101",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 2,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 6,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 11,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 11,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.1
+              ],
+              "fitness_hijos": [
+                7.2,
+                33.1
+              ]
+            }
+          },
+          {
+            "generacion": 6,
+            "max": 90.4,
+            "promedio": 82.6,
+            "min": 33.4,
+            "diversidad": 7,
+            "poblacion": [
+              {
+                "cromosoma": "100001010111",
+                "fitness": 88.5,
+                "ruleta": 13.4
+              },
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 13.45
+              },
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 13.48
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.690000000000001
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 13.6
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 13.64
+              },
+              {
+                "cromosoma": "100100110111",
+                "fitness": 33.4,
+                "ruleta": 5.0600000000000005
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.690000000000001
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010111",
+              "corte": 2,
+              "hijo1_base": "100100010111",
+              "hijo2_base": "100100010110",
+              "hijo1": "100100110111",
+              "hijo2": "100100010110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.1
+              ],
+              "fitness_hijos": [
+                33.4,
+                90.4
+              ]
+            }
+          },
+          {
+            "generacion": 7,
+            "max": 90.4,
+            "promedio": 71.8,
+            "min": 9.1,
+            "diversidad": 7,
+            "poblacion": [
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 15.459999999999999
+              },
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 15.5
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 15.74
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 15.64
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 15.690000000000001
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 15.74
+              },
+              {
+                "cromosoma": "101100001110",
+                "fitness": 26.7,
+                "ruleta": 4.65
+              },
+              {
+                "cromosoma": "110100010111",
+                "fitness": 9.1,
+                "ruleta": 1.58
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010110",
+              "corte": 10,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010110",
+              "hijo1": "101100001110",
+              "hijo2": "110100010111",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 3,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 8,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 9,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 2,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                26.7,
+                9.1
+              ]
+            }
+          },
+          {
+            "generacion": 8,
+            "max": 90.4,
+            "promedio": 89.7,
+            "min": 88.8,
+            "diversidad": 6,
+            "poblacion": [
+              {
+                "cromosoma": "001111010110",
+                "fitness": 88.8,
+                "ruleta": 12.370000000000001
+              },
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 12.4
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.59
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 12.51
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 12.55
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.59
+              },
+              {
+                "cromosoma": "100101010110",
+                "fitness": 88.9,
+                "ruleta": 12.39
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.59
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010110",
+              "corte": 5,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010110",
+              "hijo1": "100101010110",
+              "hijo2": "100100010110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 6,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                88.9,
+                90.4
+              ]
+            }
+          },
+          {
+            "generacion": 9,
+            "max": 90.4,
+            "promedio": 82.7,
+            "min": 33.1,
+            "diversidad": 6,
+            "poblacion": [
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 13.45
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.66
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 13.569999999999999
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 13.62
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.66
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.66
+              },
+              {
+                "cromosoma": "100100000110",
+                "fitness": 88.5,
+                "ruleta": 13.37
+              },
+              {
+                "cromosoma": "100110110110",
+                "fitness": 33.1,
+                "ruleta": 5.0
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010110",
+              "corte": 10,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010110",
+              "hijo1": "100100000110",
+              "hijo2": "100110110110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 8,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                88.5,
+                33.1
+              ]
+            }
+          },
+          {
+            "generacion": 10,
+            "max": 90.4,
+            "promedio": 89.9,
+            "min": 88.8,
+            "diversidad": 5,
+            "poblacion": [
+              {
+                "cromosoma": "100100010100",
+                "fitness": 89.0,
+                "ruleta": 12.370000000000001
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.57
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 12.48
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 12.53
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.57
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.57
+              },
+              {
+                "cromosoma": "100110010011",
+                "fitness": 88.8,
+                "ruleta": 12.35
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.57
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010110",
+              "corte": 9,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010110",
+              "hijo1": "100110010011",
+              "hijo2": "100100010110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 10,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                88.8,
+                90.4
+              ]
+            }
+          },
+          {
+            "generacion": 11,
+            "max": 90.4,
+            "promedio": 71.9,
+            "min": 1.0,
+            "diversidad": 5,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 15.719999999999999
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 15.61
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 15.66
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 15.719999999999999
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 15.719999999999999
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 15.719999999999999
+              },
+              {
+                "cromosoma": "110100110110",
+                "fitness": 1.0,
+                "ruleta": 0.16999999999999998
+              },
+              {
+                "cromosoma": "100100110011",
+                "fitness": 32.7,
+                "ruleta": 5.68
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010110",
+              "corte": 9,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010110",
+              "hijo1": "110100110110",
+              "hijo2": "100100110011",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 2,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 10,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                1.0,
+                32.7
+              ]
+            }
+          },
+          {
+            "generacion": 12,
+            "max": 90.4,
+            "promedio": 82.4,
+            "min": 29.6,
+            "diversidad": 5,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.719999999999999
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 13.63
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 13.669999999999998
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.719999999999999
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.719999999999999
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.719999999999999
+              },
+              {
+                "cromosoma": "100100011111",
+                "fitness": 29.6,
+                "ruleta": 4.49
+              },
+              {
+                "cromosoma": "100110000110",
+                "fitness": 87.8,
+                "ruleta": 13.330000000000002
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010110",
+              "corte": 6,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010110",
+              "hijo1": "100100011111",
+              "hijo2": "100110000110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 9,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 8,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                29.6,
+                87.8
+              ]
+            }
+          },
+          {
+            "generacion": 13,
+            "max": 90.4,
+            "promedio": 90.3,
+            "min": 89.8,
+            "diversidad": 3,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.52
+              },
+              {
+                "cromosoma": "100110010110",
+                "fitness": 89.8,
+                "ruleta": 12.440000000000001
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 12.48
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.52
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.52
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.52
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.52
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 12.48
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010110",
+              "corte": 5,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010110",
+              "hijo1": "100100010110",
+              "hijo2": "100100010111",
+              "mutaciones": [
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                90.4,
+                90.1
+              ]
+            }
+          },
+          {
+            "generacion": 14,
+            "max": 92.4,
+            "promedio": 90.4,
+            "min": 88.5,
+            "diversidad": 4,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.5
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.5
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.5
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.5
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.5
+              },
+              {
+                "cromosoma": "100100010111",
+                "fitness": 90.1,
+                "ruleta": 12.459999999999999
+              },
+              {
+                "cromosoma": "100100000110",
+                "fitness": 88.5,
+                "ruleta": 12.24
+              },
+              {
+                "cromosoma": "100100100110",
+                "fitness": 92.4,
+                "ruleta": 12.78
+              }
+            ],
+            "operacion": {
+              "padre1": "100100010110",
+              "padre2": "100100010110",
+              "corte": null,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100010110",
+              "hijo1": "100100000110",
+              "hijo2": "100100100110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 8,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 8,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                90.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                88.5,
+                92.4
+              ]
+            }
+          },
+          {
+            "generacion": 15,
+            "max": 92.4,
+            "promedio": 75.6,
+            "min": 29.6,
+            "diversidad": 4,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 14.940000000000001
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 14.940000000000001
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 14.940000000000001
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 14.940000000000001
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 14.940000000000001
+              },
+              {
+                "cromosoma": "100100100110",
+                "fitness": 92.4,
+                "ruleta": 15.27
+              },
+              {
+                "cromosoma": "100110101110",
+                "fitness": 31.1,
+                "ruleta": 5.14
+              },
+              {
+                "cromosoma": "100100011111",
+                "fitness": 29.6,
+                "ruleta": 4.89
+              }
+            ],
+            "operacion": {
+              "padre1": "100100100110",
+              "padre2": "100100010110",
+              "corte": null,
+              "hijo1_base": "100100100110",
+              "hijo2_base": "100100010110",
+              "hijo1": "100110101110",
+              "hijo2": "100100011111",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 9,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 9,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                92.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                31.1,
+                29.6
+              ]
+            }
+          },
+          {
+            "generacion": 16,
+            "max": 92.4,
+            "promedio": 90.8,
+            "min": 89.8,
+            "diversidad": 4,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.45
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.45
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.45
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.45
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.45
+              },
+              {
+                "cromosoma": "100100100110",
+                "fitness": 92.4,
+                "ruleta": 12.72
+              },
+              {
+                "cromosoma": "100100010010",
+                "fitness": 89.8,
+                "ruleta": 12.370000000000001
+              },
+              {
+                "cromosoma": "100000100110",
+                "fitness": 92.0,
+                "ruleta": 12.67
+              }
+            ],
+            "operacion": {
+              "padre1": "100100100110",
+              "padre2": "100100010110",
+              "corte": 6,
+              "hijo1_base": "100100010110",
+              "hijo2_base": "100100100110",
+              "hijo1": "100100010010",
+              "hijo2": "100000100110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 10,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 4,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                92.4,
+                90.4
+              ],
+              "fitness_hijos": [
+                89.8,
+                92.0
+              ]
+            }
+          },
+          {
+            "generacion": 17,
+            "max": 92.4,
+            "promedio": 90.6,
+            "min": 88.1,
+            "diversidad": 5,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.48
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.48
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.48
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.48
+              },
+              {
+                "cromosoma": "100100100110",
+                "fitness": 92.4,
+                "ruleta": 12.76
+              },
+              {
+                "cromosoma": "100000100110",
+                "fitness": 92.0,
+                "ruleta": 12.7
+              },
+              {
+                "cromosoma": "100110100100",
+                "fitness": 90.3,
+                "ruleta": 12.47
+              },
+              {
+                "cromosoma": "100000000110",
+                "fitness": 88.1,
+                "ruleta": 12.16
+              }
+            ],
+            "operacion": {
+              "padre1": "100100100110",
+              "padre2": "100000100110",
+              "corte": 9,
+              "hijo1_base": "100100100110",
+              "hijo2_base": "100000100110",
+              "hijo1": "100110100100",
+              "hijo2": "100000000110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 11,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 7,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                92.4,
+                92.0
+              ],
+              "fitness_hijos": [
+                90.3,
+                88.1
+              ]
+            }
+          },
+          {
+            "generacion": 18,
+            "max": 92.4,
+            "promedio": 91.3,
+            "min": 90.4,
+            "diversidad": 5,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.379999999999999
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.379999999999999
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.379999999999999
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.379999999999999
+              },
+              {
+                "cromosoma": "100100100110",
+                "fitness": 92.4,
+                "ruleta": 12.65
+              },
+              {
+                "cromosoma": "100000100110",
+                "fitness": 92.0,
+                "ruleta": 12.6
+              },
+              {
+                "cromosoma": "000100100110",
+                "fitness": 92.4,
+                "ruleta": 12.65
+              },
+              {
+                "cromosoma": "100100101010",
+                "fitness": 91.9,
+                "ruleta": 12.58
+              }
+            ],
+            "operacion": {
+              "padre1": "100100100110",
+              "padre2": "100000100110",
+              "corte": 9,
+              "hijo1_base": "100100100110",
+              "hijo2_base": "100000100110",
+              "hijo1": "000100100110",
+              "hijo2": "100100101010",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 1,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 4,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 9,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 10,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                92.4,
+                92.0
+              ],
+              "fitness_hijos": [
+                92.4,
+                91.9
+              ]
+            }
+          },
+          {
+            "generacion": 19,
+            "max": 92.4,
+            "promedio": 84.2,
+            "min": 33.4,
+            "diversidad": 7,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.419999999999998
+              },
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 13.419999999999998
+              },
+              {
+                "cromosoma": "100100100110",
+                "fitness": 92.4,
+                "ruleta": 13.709999999999999
+              },
+              {
+                "cromosoma": "100000100110",
+                "fitness": 92.0,
+                "ruleta": 13.65
+              },
+              {
+                "cromosoma": "000100100110",
+                "fitness": 92.4,
+                "ruleta": 13.709999999999999
+              },
+              {
+                "cromosoma": "100100101010",
+                "fitness": 91.9,
+                "ruleta": 13.64
+              },
+              {
+                "cromosoma": "000100100100",
+                "fitness": 90.9,
+                "ruleta": 13.49
+              },
+              {
+                "cromosoma": "000000110110",
+                "fitness": 33.4,
+                "ruleta": 4.96
+              }
+            ],
+            "operacion": {
+              "padre1": "100100100110",
+              "padre2": "000100100110",
+              "corte": 4,
+              "hijo1_base": "100100100110",
+              "hijo2_base": "000100100110",
+              "hijo1": "000100100100",
+              "hijo2": "000000110110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 1,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 11,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 4,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 8,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                92.4,
+                92.4
+              ],
+              "fitness_hijos": [
+                90.9,
+                33.4
+              ]
+            }
+          },
+          {
+            "generacion": 20,
+            "max": 92.4,
+            "promedio": 91.8,
+            "min": 90.4,
+            "diversidad": 7,
+            "poblacion": [
+              {
+                "cromosoma": "100100010110",
+                "fitness": 90.4,
+                "ruleta": 12.309999999999999
+              },
+              {
+                "cromosoma": "100100100110",
+                "fitness": 92.4,
+                "ruleta": 12.58
+              },
+              {
+                "cromosoma": "100000100110",
+                "fitness": 92.0,
+                "ruleta": 12.53
+              },
+              {
+                "cromosoma": "000100100110",
+                "fitness": 92.4,
+                "ruleta": 12.58
+              },
+              {
+                "cromosoma": "100100101010",
+                "fitness": 91.9,
+                "ruleta": 12.51
+              },
+              {
+                "cromosoma": "000100100100",
+                "fitness": 90.9,
+                "ruleta": 12.379999999999999
+              },
+              {
+                "cromosoma": "100100100110",
+                "fitness": 92.4,
+                "ruleta": 12.58
+              },
+              {
+                "cromosoma": "000100100111",
+                "fitness": 92.0,
+                "ruleta": 12.53
+              }
+            ],
+            "operacion": {
+              "padre1": "100100100110",
+              "padre2": "000100100110",
+              "corte": 7,
+              "hijo1_base": "100100100110",
+              "hijo2_base": "000100100110",
+              "hijo1": "100100100110",
+              "hijo2": "000100100111",
+              "mutaciones": [
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                92.4,
+                92.4
+              ],
+              "fitness_hijos": [
+                92.4,
+                92.0
+              ]
+            }
+          }
+        ],
+        "comparacion": {
+          "estado_fijo": {
+            "generaciones": [
+              {
+                "generacion": 0,
+                "max": 88.8,
+                "promedio": 35.0,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 1,
+                "max": 89.0,
+                "promedio": 56.6,
+                "min": 8.3,
+                "diversidad": 8
+              },
+              {
+                "generacion": 2,
+                "max": 90.4,
+                "promedio": 66.9,
+                "min": 30.6,
+                "diversidad": 8
+              },
+              {
+                "generacion": 3,
+                "max": 90.4,
+                "promedio": 66.7,
+                "min": 27.5,
+                "diversidad": 8
+              },
+              {
+                "generacion": 4,
+                "max": 90.4,
+                "promedio": 81.9,
+                "min": 32.5,
+                "diversidad": 8
+              },
+              {
+                "generacion": 5,
+                "max": 90.4,
+                "promedio": 72.1,
+                "min": 7.2,
+                "diversidad": 8
+              },
+              {
+                "generacion": 6,
+                "max": 90.4,
+                "promedio": 82.6,
+                "min": 33.4,
+                "diversidad": 7
+              },
+              {
+                "generacion": 7,
+                "max": 90.4,
+                "promedio": 71.8,
+                "min": 9.1,
+                "diversidad": 7
+              },
+              {
+                "generacion": 8,
+                "max": 90.4,
+                "promedio": 89.7,
+                "min": 88.8,
+                "diversidad": 6
+              },
+              {
+                "generacion": 9,
+                "max": 90.4,
+                "promedio": 82.7,
+                "min": 33.1,
+                "diversidad": 6
+              },
+              {
+                "generacion": 10,
+                "max": 90.4,
+                "promedio": 89.9,
+                "min": 88.8,
+                "diversidad": 5
+              },
+              {
+                "generacion": 11,
+                "max": 90.4,
+                "promedio": 71.9,
+                "min": 1.0,
+                "diversidad": 5
+              },
+              {
+                "generacion": 12,
+                "max": 90.4,
+                "promedio": 82.4,
+                "min": 29.6,
+                "diversidad": 5
+              },
+              {
+                "generacion": 13,
+                "max": 90.4,
+                "promedio": 90.3,
+                "min": 89.8,
+                "diversidad": 3
+              },
+              {
+                "generacion": 14,
+                "max": 92.4,
+                "promedio": 90.4,
+                "min": 88.5,
+                "diversidad": 4
+              },
+              {
+                "generacion": 15,
+                "max": 92.4,
+                "promedio": 75.6,
+                "min": 29.6,
+                "diversidad": 4
+              },
+              {
+                "generacion": 16,
+                "max": 92.4,
+                "promedio": 90.8,
+                "min": 89.8,
+                "diversidad": 4
+              },
+              {
+                "generacion": 17,
+                "max": 92.4,
+                "promedio": 90.6,
+                "min": 88.1,
+                "diversidad": 5
+              },
+              {
+                "generacion": 18,
+                "max": 92.4,
+                "promedio": 91.3,
+                "min": 90.4,
+                "diversidad": 5
+              },
+              {
+                "generacion": 19,
+                "max": 92.4,
+                "promedio": 84.2,
+                "min": 33.4,
+                "diversidad": 7
+              },
+              {
+                "generacion": 20,
+                "max": 92.4,
+                "promedio": 91.8,
+                "min": 90.4,
+                "diversidad": 7
+              }
+            ],
+            "mejor": 92.4,
+            "promedio_final": 91.8
+          },
+          "poblacional": {
+            "generaciones": [
+              {
+                "generacion": 0,
+                "max": 88.8,
+                "promedio": 35.0,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 1,
+                "max": 90.0,
+                "promedio": 42.0,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 2,
+                "max": 93.8,
+                "promedio": 50.5,
+                "min": 10.3,
+                "diversidad": 8
+              },
+              {
+                "generacion": 3,
+                "max": 93.8,
+                "promedio": 55.6,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 4,
+                "max": 93.8,
+                "promedio": 59.0,
+                "min": 11.8,
+                "diversidad": 8
+              },
+              {
+                "generacion": 5,
+                "max": 93.5,
+                "promedio": 90.8,
+                "min": 86.6,
+                "diversidad": 8
+              },
+              {
+                "generacion": 6,
+                "max": 94.0,
+                "promedio": 80.3,
+                "min": 11.5,
+                "diversidad": 8
+              },
+              {
+                "generacion": 7,
+                "max": 92.9,
+                "promedio": 72.6,
+                "min": 8.9,
+                "diversidad": 8
+              },
+              {
+                "generacion": 8,
+                "max": 92.2,
+                "promedio": 51.1,
+                "min": 9.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 9,
+                "max": 92.7,
+                "promedio": 67.4,
+                "min": 31.1,
+                "diversidad": 8
+              },
+              {
+                "generacion": 10,
+                "max": 92.7,
+                "promedio": 88.8,
+                "min": 85.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 11,
+                "max": 91.6,
+                "promedio": 88.3,
+                "min": 85.7,
+                "diversidad": 8
+              },
+              {
+                "generacion": 12,
+                "max": 92.5,
+                "promedio": 73.7,
+                "min": 26.3,
+                "diversidad": 8
+              },
+              {
+                "generacion": 13,
+                "max": 91.4,
+                "promedio": 75.1,
+                "min": 31.1,
+                "diversidad": 8
+              },
+              {
+                "generacion": 14,
+                "max": 91.4,
+                "promedio": 55.2,
+                "min": 4.9,
+                "diversidad": 8
+              },
+              {
+                "generacion": 15,
+                "max": 92.7,
+                "promedio": 69.3,
+                "min": 4.6,
+                "diversidad": 8
+              },
+              {
+                "generacion": 16,
+                "max": 93.6,
+                "promedio": 72.7,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 17,
+                "max": 94.0,
+                "promedio": 90.6,
+                "min": 86.1,
+                "diversidad": 8
+              },
+              {
+                "generacion": 18,
+                "max": 93.6,
+                "promedio": 54.3,
+                "min": 29.5,
+                "diversidad": 7
+              },
+              {
+                "generacion": 19,
+                "max": 91.5,
+                "promedio": 56.6,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 20,
+                "max": 88.5,
+                "promedio": 32.4,
+                "min": 1.0,
+                "diversidad": 8
+              }
+            ],
+            "mejor": 88.5,
+            "promedio_final": 32.4
+          },
+          "semilla": 7
+        },
+        "plan": {
+          "cromosoma": "100100100110",
+          "tiempo_total_horas": 16.6,
+          "dias_estimados": 4,
+          "costo_total": 814,
+          "pasos": [
+            "autoescuela",
+            "medico",
+            "antecedentes",
+            "banco",
+            "revision",
+            "segip"
+          ],
+          "riesgo": {
+            "porcentaje": 16.9,
+            "nivel": "medio"
+          }
+        }
+      }
+    },
+    {
+      "nombre": "Categoría M, Centro/Norte, requisitos parciales, menor costo",
+      "perfil": {
+        "nombre": "María Quispe",
+        "edad": 19,
+        "ci_vigente": true,
+        "categoria": "M",
+        "zona": "centro_norte",
+        "requisitos": {
+          "medico": true,
+          "autoescuela": false,
+          "antecedentes": false,
+          "deposito": true
+        },
+        "prioridad": "costo"
+      },
+      "config": {
+        "poblacion": 8,
+        "generaciones": 20,
+        "pc": 0.8,
+        "pm": 0.12,
+        "modelo": "poblacional",
+        "semilla": 11
+      },
+      "esperado": {
+        "validacion_habilitado": true,
+        "mejor": {
+          "cromosoma": "010000010010",
+          "genes": [
+            {
+              "gen": 1,
+              "nombre": "Secuencia previa",
+              "bits": "01",
+              "valor": 1,
+              "etiqueta": "Antecedentes → Médico → Autoescuela → Banco"
+            },
+            {
+              "gen": 2,
+              "nombre": "Sede SEGIP",
+              "bits": "00",
+              "valor": 0,
+              "etiqueta": "Zona Norte — Calle Bolívar esq. Av. Sucre"
+            },
+            {
+              "gen": 3,
+              "nombre": "Franja horaria",
+              "bits": "00",
+              "valor": 0,
+              "etiqueta": "07:00 – 09:00"
+            },
+            {
+              "gen": 4,
+              "nombre": "Modalidad de pago",
+              "bits": "01",
+              "valor": 1,
+              "etiqueta": "Ventanilla Banco Unión (hora valle)"
+            },
+            {
+              "gen": 5,
+              "nombre": "Preparación de conducción",
+              "bits": "00",
+              "valor": 0,
+              "etiqueta": "Curso mínimo obligatorio (sin preparación adicional)"
+            },
+            {
+              "gen": 6,
+              "nombre": "Revisión documental",
+              "bits": "10",
+              "valor": 2,
+              "etiqueta": "Verificación completa de los 5 requisitos"
+            }
+          ],
+          "fitness": 95.4,
+          "subpuntajes": {
+            "C": 100.0,
+            "T": 92.5,
+            "E": 99.7,
+            "A": 77.5
+          },
+          "penalizacion": 0.0,
+          "valido": true,
+          "invalidos": [],
+          "ruleta": 22.09
+        },
+        "historial": [
+          {
+            "generacion": 0,
+            "max": 93.4,
+            "promedio": 41.4,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "100000101111",
+                "fitness": 37.7,
+                "ruleta": 11.379999999999999
+              },
+              {
+                "cromosoma": "100001111010",
+                "fitness": 34.9,
+                "ruleta": 10.540000000000001
+              },
+              {
+                "cromosoma": "100110111010",
+                "fitness": 34.8,
+                "ruleta": 10.51
+              },
+              {
+                "cromosoma": "100101110001",
+                "fitness": 37.8,
+                "ruleta": 11.41
+              },
+              {
+                "cromosoma": "110110011100",
+                "fitness": 1.0,
+                "ruleta": 0.3
+              },
+              {
+                "cromosoma": "100010011011",
+                "fitness": 90.6,
+                "ruleta": 27.360000000000003
+              },
+              {
+                "cromosoma": "000101000111",
+                "fitness": 93.4,
+                "ruleta": 28.2
+              },
+              {
+                "cromosoma": "100001111100",
+                "fitness": 1.0,
+                "ruleta": 0.3
+              }
+            ],
+            "operacion": null
+          },
+          {
+            "generacion": 1,
+            "max": 90.9,
+            "promedio": 31.5,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "110110011011",
+                "fitness": 13.5,
+                "ruleta": 5.35
+              },
+              {
+                "cromosoma": "100000101111",
+                "fitness": 37.7,
+                "ruleta": 14.95
+              },
+              {
+                "cromosoma": "100110111110",
+                "fitness": 1.0,
+                "ruleta": 0.4
+              },
+              {
+                "cromosoma": "110110110010",
+                "fitness": 1.0,
+                "ruleta": 0.4
+              },
+              {
+                "cromosoma": "000000001111",
+                "fitness": 37.7,
+                "ruleta": 14.95
+              },
+              {
+                "cromosoma": "100101111001",
+                "fitness": 33.7,
+                "ruleta": 13.36
+              },
+              {
+                "cromosoma": "100010011010",
+                "fitness": 90.9,
+                "ruleta": 36.04
+              },
+              {
+                "cromosoma": "000110001111",
+                "fitness": 36.7,
+                "ruleta": 14.55
+              }
+            ],
+            "operacion": {
+              "padre1": "100010011011",
+              "padre2": "100110111010",
+              "corte": 5,
+              "hijo1_base": "100010111010",
+              "hijo2_base": "100110011011",
+              "hijo1": "100010011010",
+              "hijo2": "000110001111",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 7,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 1,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 8,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 10,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.6,
+                34.8
+              ],
+              "fitness_hijos": [
+                90.9,
+                36.7
+              ]
+            }
+          },
+          {
+            "generacion": 2,
+            "max": 94.8,
+            "promedio": 52.1,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "100000111110",
+                "fitness": 1.0,
+                "ruleta": 0.24
+              },
+              {
+                "cromosoma": "100010000011",
+                "fitness": 94.8,
+                "ruleta": 22.740000000000002
+              },
+              {
+                "cromosoma": "010010101011",
+                "fitness": 90.6,
+                "ruleta": 21.73
+              },
+              {
+                "cromosoma": "000010011010",
+                "fitness": 90.9,
+                "ruleta": 21.8
+              },
+              {
+                "cromosoma": "100100001111",
+                "fitness": 37.2,
+                "ruleta": 8.92
+              },
+              {
+                "cromosoma": "100001111001",
+                "fitness": 34.4,
+                "ruleta": 8.25
+              },
+              {
+                "cromosoma": "100101111001",
+                "fitness": 33.7,
+                "ruleta": 8.08
+              },
+              {
+                "cromosoma": "100111111001",
+                "fitness": 34.3,
+                "ruleta": 8.23
+              }
+            ],
+            "operacion": {
+              "padre1": "100000101111",
+              "padre2": "100010011010",
+              "corte": 5,
+              "hijo1_base": "100000011010",
+              "hijo2_base": "100010101111",
+              "hijo1": "100000111110",
+              "hijo2": "100010000011",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 10,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 7,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 9,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 10,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                37.7,
+                90.9
+              ],
+              "fitness_hijos": [
+                1.0,
+                94.8
+              ]
+            }
+          },
+          {
+            "generacion": 3,
+            "max": 93.8,
+            "promedio": 40.2,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "111010000111",
+                "fitness": 17.2,
+                "ruleta": 5.35
+              },
+              {
+                "cromosoma": "110010101011",
+                "fitness": 14.1,
+                "ruleta": 4.38
+              },
+              {
+                "cromosoma": "010010101011",
+                "fitness": 90.6,
+                "ruleta": 28.160000000000004
+              },
+              {
+                "cromosoma": "010010111011",
+                "fitness": 35.1,
+                "ruleta": 10.91
+              },
+              {
+                "cromosoma": "010101111101",
+                "fitness": 1.0,
+                "ruleta": 0.31
+              },
+              {
+                "cromosoma": "100010111011",
+                "fitness": 35.1,
+                "ruleta": 10.91
+              },
+              {
+                "cromosoma": "100101010010",
+                "fitness": 93.8,
+                "ruleta": 29.160000000000004
+              },
+              {
+                "cromosoma": "100010111001",
+                "fitness": 34.8,
+                "ruleta": 10.82
+              }
+            ],
+            "operacion": {
+              "padre1": "100101111001",
+              "padre2": "100010000011",
+              "corte": 6,
+              "hijo1_base": "100101000011",
+              "hijo2_base": "100010111001",
+              "hijo1": "100101010010",
+              "hijo2": "100010111001",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 8,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 12,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                33.7,
+                94.8
+              ],
+              "fitness_hijos": [
+                93.8,
+                34.8
+              ]
+            }
+          },
+          {
+            "generacion": 4,
+            "max": 94.5,
+            "promedio": 60.3,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "110010100111",
+                "fitness": 18.1,
+                "ruleta": 3.75
+              },
+              {
+                "cromosoma": "011010011011",
+                "fitness": 89.7,
+                "ruleta": 18.580000000000002
+              },
+              {
+                "cromosoma": "000010111110",
+                "fitness": 1.0,
+                "ruleta": 0.21000000000000002
+              },
+              {
+                "cromosoma": "100111010001",
+                "fitness": 94.0,
+                "ruleta": 19.47
+              },
+              {
+                "cromosoma": "010001010010",
+                "fitness": 94.5,
+                "ruleta": 19.580000000000002
+              },
+              {
+                "cromosoma": "100101010010",
+                "fitness": 93.8,
+                "ruleta": 19.43
+              },
+              {
+                "cromosoma": "111010011111",
+                "fitness": 1.0,
+                "ruleta": 0.21000000000000002
+              },
+              {
+                "cromosoma": "010010101011",
+                "fitness": 90.6,
+                "ruleta": 18.77
+              }
+            ],
+            "operacion": {
+              "padre1": "100101010010",
+              "padre2": "100101010010",
+              "corte": 10,
+              "hijo1_base": "100101010010",
+              "hijo2_base": "100101010010",
+              "hijo1": "010001010010",
+              "hijo2": "100101010010",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 1,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 2,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 4,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                93.8,
+                93.8
+              ],
+              "fitness_hijos": [
+                94.5,
+                93.8
+              ]
+            }
+          },
+          {
+            "generacion": 5,
+            "max": 94.3,
+            "promedio": 72.0,
+            "min": 35.1,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "010010111011",
+                "fitness": 35.1,
+                "ruleta": 6.1
+              },
+              {
+                "cromosoma": "010011101011",
+                "fitness": 90.7,
+                "ruleta": 15.75
+              },
+              {
+                "cromosoma": "100101010010",
+                "fitness": 93.8,
+                "ruleta": 16.29
+              },
+              {
+                "cromosoma": "010101010001",
+                "fitness": 93.3,
+                "ruleta": 16.21
+              },
+              {
+                "cromosoma": "010001010000",
+                "fitness": 93.3,
+                "ruleta": 16.21
+              },
+              {
+                "cromosoma": "100001110010",
+                "fitness": 39.0,
+                "ruleta": 6.7700000000000005
+              },
+              {
+                "cromosoma": "010010100101",
+                "fitness": 94.3,
+                "ruleta": 16.380000000000003
+              },
+              {
+                "cromosoma": "000101011111",
+                "fitness": 36.2,
+                "ruleta": 6.29
+              }
+            ],
+            "operacion": {
+              "padre1": "010010101011",
+              "padre2": "100111010001",
+              "corte": 8,
+              "hijo1_base": "010010100001",
+              "hijo2_base": "100111011011",
+              "hijo1": "010010100101",
+              "hijo2": "000101011111",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 10,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 1,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 5,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 10,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                90.6,
+                94.0
+              ],
+              "fitness_hijos": [
+                94.3,
+                36.2
+              ]
+            }
+          },
+          {
+            "generacion": 6,
+            "max": 95.4,
+            "promedio": 54.0,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "010101000010",
+                "fitness": 93.8,
+                "ruleta": 21.72
+              },
+              {
+                "cromosoma": "100001010101",
+                "fitness": 93.8,
+                "ruleta": 21.72
+              },
+              {
+                "cromosoma": "111111101011",
+                "fitness": 13.0,
+                "ruleta": 3.0100000000000002
+              },
+              {
+                "cromosoma": "010000010010",
+                "fitness": 95.4,
+                "ruleta": 22.09
+              },
+              {
+                "cromosoma": "010010110011",
+                "fitness": 39.3,
+                "ruleta": 9.1
+              },
+              {
+                "cromosoma": "110010111101",
+                "fitness": 1.0,
+                "ruleta": 0.22999999999999998
+              },
+              {
+                "cromosoma": "010011010111",
+                "fitness": 94.6,
+                "ruleta": 21.9
+              },
+              {
+                "cromosoma": "010101111100",
+                "fitness": 1.0,
+                "ruleta": 0.22999999999999998
+              }
+            ],
+            "operacion": {
+              "padre1": "100101010010",
+              "padre2": "010011101011",
+              "corte": 4,
+              "hijo1_base": "100111101011",
+              "hijo2_base": "010001010010",
+              "hijo1": "111111101011",
+              "hijo2": "010000010010",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 2,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 3,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 6,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                93.8,
+                90.7
+              ],
+              "fitness_hijos": [
+                13.0,
+                95.4
+              ]
+            }
+          },
+          {
+            "generacion": 7,
+            "max": 95.0,
+            "promedio": 63.9,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "000101010111",
+                "fitness": 93.4,
+                "ruleta": 18.259999999999998
+              },
+              {
+                "cromosoma": "011001111101",
+                "fitness": 1.0,
+                "ruleta": 0.2
+              },
+              {
+                "cromosoma": "010001000111",
+                "fitness": 94.1,
+                "ruleta": 18.4
+              },
+              {
+                "cromosoma": "010001010101",
+                "fitness": 93.8,
+                "ruleta": 18.34
+              },
+              {
+                "cromosoma": "010001110111",
+                "fitness": 38.6,
+                "ruleta": 7.55
+              },
+              {
+                "cromosoma": "010011010111",
+                "fitness": 94.6,
+                "ruleta": 18.490000000000002
+              },
+              {
+                "cromosoma": "110110110101",
+                "fitness": 1.0,
+                "ruleta": 0.2
+              },
+              {
+                "cromosoma": "100010010010",
+                "fitness": 95.0,
+                "ruleta": 18.57
+              }
+            ],
+            "operacion": {
+              "padre1": "010010110011",
+              "padre2": "100001010101",
+              "corte": 7,
+              "hijo1_base": "010010110101",
+              "hijo2_base": "100001010011",
+              "hijo1": "110110110101",
+              "hijo2": "100010010010",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 1,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 4,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 6,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                39.3,
+                93.8
+              ],
+              "fitness_hijos": [
+                1.0,
+                95.0
+              ]
+            }
+          },
+          {
+            "generacion": 8,
+            "max": 94.1,
+            "promedio": 70.6,
+            "min": 17.6,
+            "diversidad": 7,
+            "poblacion": [
+              {
+                "cromosoma": "010001010111",
+                "fitness": 94.1,
+                "ruleta": 16.669999999999998
+              },
+              {
+                "cromosoma": "000111010111",
+                "fitness": 94.0,
+                "ruleta": 16.65
+              },
+              {
+                "cromosoma": "010001000111",
+                "fitness": 94.1,
+                "ruleta": 16.669999999999998
+              },
+              {
+                "cromosoma": "000101010001",
+                "fitness": 93.3,
+                "ruleta": 16.52
+              },
+              {
+                "cromosoma": "010011110111",
+                "fitness": 39.1,
+                "ruleta": 6.93
+              },
+              {
+                "cromosoma": "010001110101",
+                "fitness": 38.3,
+                "ruleta": 6.779999999999999
+              },
+              {
+                "cromosoma": "010001010111",
+                "fitness": 94.1,
+                "ruleta": 16.669999999999998
+              },
+              {
+                "cromosoma": "110001000111",
+                "fitness": 17.6,
+                "ruleta": 3.12
+              }
+            ],
+            "operacion": {
+              "padre1": "010011010111",
+              "padre2": "000101010111",
+              "corte": 4,
+              "hijo1_base": "010001010111",
+              "hijo2_base": "000111010111",
+              "hijo1": "010001010111",
+              "hijo2": "000111010111",
+              "mutaciones": [],
+              "fitness_padres": [
+                94.6,
+                93.4
+              ],
+              "fitness_hijos": [
+                94.1,
+                94.0
+              ]
+            }
+          },
+          {
+            "generacion": 9,
+            "max": 94.3,
+            "promedio": 76.8,
+            "min": 14.2,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "000001010111",
+                "fitness": 94.1,
+                "ruleta": 15.330000000000002
+              },
+              {
+                "cromosoma": "010001001101",
+                "fitness": 36.2,
+                "ruleta": 5.9
+              },
+              {
+                "cromosoma": "000001000101",
+                "fitness": 93.8,
+                "ruleta": 15.280000000000001
+              },
+              {
+                "cromosoma": "010001010110",
+                "fitness": 94.3,
+                "ruleta": 15.36
+              },
+              {
+                "cromosoma": "000101000111",
+                "fitness": 93.4,
+                "ruleta": 15.209999999999999
+              },
+              {
+                "cromosoma": "010001010001",
+                "fitness": 94.0,
+                "ruleta": 15.309999999999999
+              },
+              {
+                "cromosoma": "100111010111",
+                "fitness": 94.0,
+                "ruleta": 15.309999999999999
+              },
+              {
+                "cromosoma": "110000011001",
+                "fitness": 14.2,
+                "ruleta": 2.31
+              }
+            ],
+            "operacion": {
+              "padre1": "010001010111",
+              "padre2": "010001000111",
+              "corte": 5,
+              "hijo1_base": "010001000111",
+              "hijo2_base": "010001010111",
+              "hijo1": "000001000101",
+              "hijo2": "010001010110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 2,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 11,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 12,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                94.1,
+                94.1
+              ],
+              "fitness_hijos": [
+                93.8,
+                94.3
+              ]
+            }
+          },
+          {
+            "generacion": 10,
+            "max": 94.9,
+            "promedio": 86.6,
+            "min": 37.1,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "010001010111",
+                "fitness": 94.1,
+                "ruleta": 13.59
+              },
+              {
+                "cromosoma": "010000011001",
+                "fitness": 90.7,
+                "ruleta": 13.1
+              },
+              {
+                "cromosoma": "010101010110",
+                "fitness": 93.6,
+                "ruleta": 13.52
+              },
+              {
+                "cromosoma": "010001010110",
+                "fitness": 94.3,
+                "ruleta": 13.62
+              },
+              {
+                "cromosoma": "010001000001",
+                "fitness": 94.0,
+                "ruleta": 13.580000000000002
+              },
+              {
+                "cromosoma": "010000001101",
+                "fitness": 37.1,
+                "ruleta": 5.36
+              },
+              {
+                "cromosoma": "000111010101",
+                "fitness": 93.7,
+                "ruleta": 13.530000000000001
+              },
+              {
+                "cromosoma": "000000000111",
+                "fitness": 94.9,
+                "ruleta": 13.709999999999999
+              }
+            ],
+            "operacion": {
+              "padre1": "100111010111",
+              "padre2": "000001000101",
+              "corte": 9,
+              "hijo1_base": "100111010101",
+              "hijo2_base": "000001000111",
+              "hijo1": "000111010101",
+              "hijo2": "000000000111",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 1,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 6,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                94.0,
+                93.8
+              ],
+              "fitness_hijos": [
+                93.7,
+                94.9
+              ]
+            }
+          },
+          {
+            "generacion": 11,
+            "max": 94.3,
+            "promedio": 67.6,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "111100011111",
+                "fitness": 1.0,
+                "ruleta": 0.19
+              },
+              {
+                "cromosoma": "100001010111",
+                "fitness": 94.1,
+                "ruleta": 17.41
+              },
+              {
+                "cromosoma": "000000001101",
+                "fitness": 37.1,
+                "ruleta": 6.859999999999999
+              },
+              {
+                "cromosoma": "010111010101",
+                "fitness": 93.7,
+                "ruleta": 17.34
+              },
+              {
+                "cromosoma": "001000111001",
+                "fitness": 34.2,
+                "ruleta": 6.33
+              },
+              {
+                "cromosoma": "000101010111",
+                "fitness": 93.4,
+                "ruleta": 17.28
+              },
+              {
+                "cromosoma": "010001000110",
+                "fitness": 94.3,
+                "ruleta": 17.45
+              },
+              {
+                "cromosoma": "011101000101",
+                "fitness": 92.7,
+                "ruleta": 17.15
+              }
+            ],
+            "operacion": {
+              "padre1": "010001000001",
+              "padre2": "010101010110",
+              "corte": 7,
+              "hijo1_base": "010001010110",
+              "hijo2_base": "010101000001",
+              "hijo1": "010001000110",
+              "hijo2": "011101000101",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 8,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 3,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 10,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                94.0,
+                93.6
+              ],
+              "fitness_hijos": [
+                94.3,
+                92.7
+              ]
+            }
+          },
+          {
+            "generacion": 12,
+            "max": 95.2,
+            "promedio": 74.6,
+            "min": 16.8,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "011001000110",
+                "fitness": 93.6,
+                "ruleta": 15.690000000000001
+              },
+              {
+                "cromosoma": "001100010101",
+                "fitness": 93.5,
+                "ruleta": 15.669999999999998
+              },
+              {
+                "cromosoma": "010000100110",
+                "fitness": 95.2,
+                "ruleta": 15.95
+              },
+              {
+                "cromosoma": "110001000110",
+                "fitness": 17.8,
+                "ruleta": 2.98
+              },
+              {
+                "cromosoma": "010111000101",
+                "fitness": 93.7,
+                "ruleta": 15.7
+              },
+              {
+                "cromosoma": "011101100100",
+                "fitness": 92.0,
+                "ruleta": 15.419999999999998
+              },
+              {
+                "cromosoma": "111001000111",
+                "fitness": 16.8,
+                "ruleta": 2.82
+              },
+              {
+                "cromosoma": "100001010111",
+                "fitness": 94.1,
+                "ruleta": 15.77
+              }
+            ],
+            "operacion": {
+              "padre1": "010001000110",
+              "padre2": "010001000110",
+              "corte": 9,
+              "hijo1_base": "010001000110",
+              "hijo2_base": "010001000110",
+              "hijo1": "010000100110",
+              "hijo2": "110001000110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 6,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 1,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                94.3,
+                94.3
+              ],
+              "fitness_hijos": [
+                95.2,
+                17.8
+              ]
+            }
+          },
+          {
+            "generacion": 13,
+            "max": 94.8,
+            "promedio": 72.7,
+            "min": 37.2,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "011001000010",
+                "fitness": 93.8,
+                "ruleta": 16.130000000000003
+              },
+              {
+                "cromosoma": "000010000110",
+                "fitness": 94.8,
+                "ruleta": 16.31
+              },
+              {
+                "cromosoma": "100001010011",
+                "fitness": 94.3,
+                "ruleta": 16.22
+              },
+              {
+                "cromosoma": "100101110111",
+                "fitness": 37.9,
+                "ruleta": 6.5200000000000005
+              },
+              {
+                "cromosoma": "000000101111",
+                "fitness": 37.7,
+                "ruleta": 6.4799999999999995
+              },
+              {
+                "cromosoma": "010111000101",
+                "fitness": 93.7,
+                "ruleta": 16.119999999999997
+              },
+              {
+                "cromosoma": "101101100100",
+                "fitness": 92.0,
+                "ruleta": 15.819999999999999
+              },
+              {
+                "cromosoma": "100100011111",
+                "fitness": 37.2,
+                "ruleta": 6.4
+              }
+            ],
+            "operacion": {
+              "padre1": "011001000110",
+              "padre2": "110001000110",
+              "corte": 6,
+              "hijo1_base": "011001000110",
+              "hijo2_base": "110001000110",
+              "hijo1": "011001000010",
+              "hijo2": "000010000110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 10,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 1,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 2,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 6,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                93.6,
+                17.8
+              ],
+              "fitness_hijos": [
+                93.8,
+                94.8
+              ]
+            }
+          },
+          {
+            "generacion": 14,
+            "max": 94.5,
+            "promedio": 65.5,
+            "min": 1.0,
+            "diversidad": 7,
+            "poblacion": [
+              {
+                "cromosoma": "011001100010",
+                "fitness": 93.8,
+                "ruleta": 17.9
+              },
+              {
+                "cromosoma": "011010000101",
+                "fitness": 93.4,
+                "ruleta": 17.830000000000002
+              },
+              {
+                "cromosoma": "110111101110",
+                "fitness": 1.0,
+                "ruleta": 0.19
+              },
+              {
+                "cromosoma": "011001010010",
+                "fitness": 93.8,
+                "ruleta": 17.9
+              },
+              {
+                "cromosoma": "110101010001",
+                "fitness": 16.8,
+                "ruleta": 3.21
+              },
+              {
+                "cromosoma": "011001100010",
+                "fitness": 93.8,
+                "ruleta": 17.9
+              },
+              {
+                "cromosoma": "000001000010",
+                "fitness": 94.5,
+                "ruleta": 18.04
+              },
+              {
+                "cromosoma": "001000101111",
+                "fitness": 36.8,
+                "ruleta": 7.0200000000000005
+              }
+            ],
+            "operacion": {
+              "padre1": "000000101111",
+              "padre2": "011001000010",
+              "corte": 3,
+              "hijo1_base": "000001000010",
+              "hijo2_base": "011000101111",
+              "hijo1": "000001000010",
+              "hijo2": "001000101111",
+              "mutaciones": [
+                {
+                  "individuo": 2,
+                  "bit": 2,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                37.7,
+                93.8
+              ],
+              "fitness_hijos": [
+                94.5,
+                36.8
+              ]
+            }
+          },
+          {
+            "generacion": 15,
+            "max": 93.8,
+            "promedio": 80.9,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "001000111111",
+                "fitness": 1.0,
+                "ruleta": 0.15
+              },
+              {
+                "cromosoma": "001000101010",
+                "fitness": 90.3,
+                "ruleta": 13.959999999999999
+              },
+              {
+                "cromosoma": "011100100000",
+                "fitness": 92.9,
+                "ruleta": 14.36
+              },
+              {
+                "cromosoma": "011001100000",
+                "fitness": 92.5,
+                "ruleta": 14.3
+              },
+              {
+                "cromosoma": "011000010000",
+                "fitness": 93.1,
+                "ruleta": 14.39
+              },
+              {
+                "cromosoma": "001000101011",
+                "fitness": 90.0,
+                "ruleta": 13.91
+              },
+              {
+                "cromosoma": "001001100010",
+                "fitness": 93.8,
+                "ruleta": 14.5
+              },
+              {
+                "cromosoma": "011101100110",
+                "fitness": 93.2,
+                "ruleta": 14.41
+              }
+            ],
+            "operacion": {
+              "padre1": "011001100010",
+              "padre2": "011001100010",
+              "corte": 3,
+              "hijo1_base": "011001100010",
+              "hijo2_base": "011001100010",
+              "hijo1": "001001100010",
+              "hijo2": "011101100110",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 2,
+                  "antes": "1",
+                  "despues": "0"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 4,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 10,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                93.8,
+                93.8
+              ],
+              "fitness_hijos": [
+                93.8,
+                93.2
+              ]
+            }
+          },
+          {
+            "generacion": 16,
+            "max": 95.4,
+            "promedio": 57.6,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "001000100011",
+                "fitness": 94.2,
+                "ruleta": 20.44
+              },
+              {
+                "cromosoma": "010101111111",
+                "fitness": 1.0,
+                "ruleta": 0.22000000000000003
+              },
+              {
+                "cromosoma": "111101101010",
+                "fitness": 12.8,
+                "ruleta": 2.7800000000000002
+              },
+              {
+                "cromosoma": "001000110000",
+                "fitness": 37.6,
+                "ruleta": 8.16
+              },
+              {
+                "cromosoma": "101000111000",
+                "fitness": 33.5,
+                "ruleta": 7.2700000000000005
+              },
+              {
+                "cromosoma": "010000010010",
+                "fitness": 95.4,
+                "ruleta": 20.7
+              },
+              {
+                "cromosoma": "011001100011",
+                "fitness": 93.5,
+                "ruleta": 20.29
+              },
+              {
+                "cromosoma": "001011000000",
+                "fitness": 92.8,
+                "ruleta": 20.14
+              }
+            ],
+            "operacion": {
+              "padre1": "001000101010",
+              "padre2": "011000010000",
+              "corte": 9,
+              "hijo1_base": "001000101000",
+              "hijo2_base": "011000010010",
+              "hijo1": "101000111000",
+              "hijo2": "010000010010",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 1,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 8,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 3,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                90.3,
+                93.1
+              ],
+              "fitness_hijos": [
+                33.5,
+                95.4
+              ]
+            }
+          },
+          {
+            "generacion": 17,
+            "max": 95.2,
+            "promedio": 93.2,
+            "min": 90.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "010000010011",
+                "fitness": 95.2,
+                "ruleta": 12.78
+              },
+              {
+                "cromosoma": "001010100000",
+                "fitness": 92.8,
+                "ruleta": 12.45
+              },
+              {
+                "cromosoma": "011011010000",
+                "fitness": 92.8,
+                "ruleta": 12.45
+              },
+              {
+                "cromosoma": "001011000000",
+                "fitness": 92.8,
+                "ruleta": 12.45
+              },
+              {
+                "cromosoma": "001010100011",
+                "fitness": 93.9,
+                "ruleta": 12.6
+              },
+              {
+                "cromosoma": "001000101011",
+                "fitness": 90.0,
+                "ruleta": 12.08
+              },
+              {
+                "cromosoma": "001000100001",
+                "fitness": 93.9,
+                "ruleta": 12.6
+              },
+              {
+                "cromosoma": "010011010000",
+                "fitness": 93.8,
+                "ruleta": 12.59
+              }
+            ],
+            "operacion": {
+              "padre1": "010000010010",
+              "padre2": "001000100011",
+              "corte": 10,
+              "hijo1_base": "010000010011",
+              "hijo2_base": "001000100010",
+              "hijo1": "010000010011",
+              "hijo2": "001010100000",
+              "mutaciones": [
+                {
+                  "individuo": 2,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 11,
+                  "antes": "1",
+                  "despues": "0"
+                }
+              ],
+              "fitness_padres": [
+                95.4,
+                94.2
+              ],
+              "fitness_hijos": [
+                95.2,
+                92.8
+              ]
+            }
+          },
+          {
+            "generacion": 18,
+            "max": 94.6,
+            "promedio": 64.9,
+            "min": 1.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "001010100001",
+                "fitness": 93.6,
+                "ruleta": 18.03
+              },
+              {
+                "cromosoma": "111001010001",
+                "fitness": 16.7,
+                "ruleta": 3.22
+              },
+              {
+                "cromosoma": "010010100111",
+                "fitness": 94.6,
+                "ruleta": 18.22
+              },
+              {
+                "cromosoma": "001010111111",
+                "fitness": 1.0,
+                "ruleta": 0.19
+              },
+              {
+                "cromosoma": "000111010000",
+                "fitness": 93.2,
+                "ruleta": 17.95
+              },
+              {
+                "cromosoma": "001011001000",
+                "fitness": 88.7,
+                "ruleta": 17.080000000000002
+              },
+              {
+                "cromosoma": "001000110000",
+                "fitness": 37.6,
+                "ruleta": 7.24
+              },
+              {
+                "cromosoma": "010011000000",
+                "fitness": 93.8,
+                "ruleta": 18.07
+              }
+            ],
+            "operacion": {
+              "padre1": "010000010011",
+              "padre2": "001010100011",
+              "corte": 7,
+              "hijo1_base": "010000000011",
+              "hijo2_base": "001010110011",
+              "hijo1": "010010100111",
+              "hijo2": "001010111111",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 5,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 7,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 1,
+                  "bit": 10,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 9,
+                  "antes": "0",
+                  "despues": "1"
+                },
+                {
+                  "individuo": 2,
+                  "bit": 10,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                95.2,
+                93.9
+              ],
+              "fitness_hijos": [
+                94.6,
+                1.0
+              ]
+            }
+          },
+          {
+            "generacion": 19,
+            "max": 94.0,
+            "promedio": 82.6,
+            "min": 16.0,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "000111010001",
+                "fitness": 94.0,
+                "ruleta": 14.23
+              },
+              {
+                "cromosoma": "111001010000",
+                "fitness": 16.0,
+                "ruleta": 2.42
+              },
+              {
+                "cromosoma": "001000010000",
+                "fitness": 93.1,
+                "ruleta": 14.09
+              },
+              {
+                "cromosoma": "010011010000",
+                "fitness": 93.8,
+                "ruleta": 14.2
+              },
+              {
+                "cromosoma": "000111001000",
+                "fitness": 89.1,
+                "ruleta": 13.49
+              },
+              {
+                "cromosoma": "001011010000",
+                "fitness": 92.8,
+                "ruleta": 14.05
+              },
+              {
+                "cromosoma": "010001001000",
+                "fitness": 89.1,
+                "ruleta": 13.49
+              },
+              {
+                "cromosoma": "011011010000",
+                "fitness": 92.8,
+                "ruleta": 14.05
+              }
+            ],
+            "operacion": {
+              "padre1": "000111010000",
+              "padre2": "111001010001",
+              "corte": 8,
+              "hijo1_base": "000111010001",
+              "hijo2_base": "111001010000",
+              "hijo1": "000111010001",
+              "hijo2": "111001010000",
+              "mutaciones": [],
+              "fitness_padres": [
+                93.2,
+                16.7
+              ],
+              "fitness_hijos": [
+                94.0,
+                16.0
+              ]
+            }
+          },
+          {
+            "generacion": 20,
+            "max": 94.5,
+            "promedio": 82.1,
+            "min": 13.3,
+            "diversidad": 8,
+            "poblacion": [
+              {
+                "cromosoma": "001001000011",
+                "fitness": 93.5,
+                "ruleta": 14.24
+              },
+              {
+                "cromosoma": "000110010000",
+                "fitness": 93.1,
+                "ruleta": 14.180000000000001
+              },
+              {
+                "cromosoma": "110111011001",
+                "fitness": 13.3,
+                "ruleta": 2.0300000000000002
+              },
+              {
+                "cromosoma": "010001001000",
+                "fitness": 89.1,
+                "ruleta": 13.569999999999999
+              },
+              {
+                "cromosoma": "010011011000",
+                "fitness": 89.6,
+                "ruleta": 13.65
+              },
+              {
+                "cromosoma": "000110001000",
+                "fitness": 89.0,
+                "ruleta": 13.55
+              },
+              {
+                "cromosoma": "000111010010",
+                "fitness": 94.5,
+                "ruleta": 14.39
+              },
+              {
+                "cromosoma": "010011010001",
+                "fitness": 94.5,
+                "ruleta": 14.39
+              }
+            ],
+            "operacion": {
+              "padre1": "000111010001",
+              "padre2": "010011010000",
+              "corte": 8,
+              "hijo1_base": "000111010000",
+              "hijo2_base": "010011010001",
+              "hijo1": "000111010010",
+              "hijo2": "010011010001",
+              "mutaciones": [
+                {
+                  "individuo": 1,
+                  "bit": 11,
+                  "antes": "0",
+                  "despues": "1"
+                }
+              ],
+              "fitness_padres": [
+                94.0,
+                93.8
+              ],
+              "fitness_hijos": [
+                94.5,
+                94.5
+              ]
+            }
+          }
+        ],
+        "comparacion": {
+          "estado_fijo": {
+            "generaciones": [
+              {
+                "generacion": 0,
+                "max": 93.4,
+                "promedio": 41.4,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 1,
+                "max": 94.2,
+                "promedio": 64.6,
+                "min": 34.8,
+                "diversidad": 8
+              },
+              {
+                "generacion": 2,
+                "max": 94.2,
+                "promedio": 79.3,
+                "min": 37.7,
+                "diversidad": 7
+              },
+              {
+                "generacion": 3,
+                "max": 94.2,
+                "promedio": 77.0,
+                "min": 17.7,
+                "diversidad": 7
+              },
+              {
+                "generacion": 4,
+                "max": 94.2,
+                "promedio": 92.9,
+                "min": 89.5,
+                "diversidad": 7
+              },
+              {
+                "generacion": 5,
+                "max": 94.8,
+                "promedio": 94.0,
+                "min": 93.4,
+                "diversidad": 7
+              },
+              {
+                "generacion": 6,
+                "max": 94.8,
+                "promedio": 87.4,
+                "min": 39.4,
+                "diversidad": 8
+              },
+              {
+                "generacion": 7,
+                "max": 94.8,
+                "promedio": 84.8,
+                "min": 17.1,
+                "diversidad": 8
+              },
+              {
+                "generacion": 8,
+                "max": 94.8,
+                "promedio": 94.6,
+                "min": 94.2,
+                "diversidad": 7
+              },
+              {
+                "generacion": 9,
+                "max": 94.8,
+                "promedio": 86.7,
+                "min": 34.8,
+                "diversidad": 7
+              },
+              {
+                "generacion": 10,
+                "max": 94.8,
+                "promedio": 94.6,
+                "min": 94.2,
+                "diversidad": 6
+              },
+              {
+                "generacion": 11,
+                "max": 95.4,
+                "promedio": 94.9,
+                "min": 94.6,
+                "diversidad": 5
+              },
+              {
+                "generacion": 12,
+                "max": 95.4,
+                "promedio": 84.6,
+                "min": 14.2,
+                "diversidad": 6
+              },
+              {
+                "generacion": 13,
+                "max": 95.4,
+                "promedio": 84.9,
+                "min": 18.5,
+                "diversidad": 6
+              },
+              {
+                "generacion": 14,
+                "max": 95.4,
+                "promedio": 94.9,
+                "min": 94.5,
+                "diversidad": 6
+              },
+              {
+                "generacion": 15,
+                "max": 95.4,
+                "promedio": 85.3,
+                "min": 18.7,
+                "diversidad": 7
+              },
+              {
+                "generacion": 16,
+                "max": 95.4,
+                "promedio": 87.9,
+                "min": 37.7,
+                "diversidad": 6
+              },
+              {
+                "generacion": 17,
+                "max": 95.4,
+                "promedio": 95.1,
+                "min": 94.8,
+                "diversidad": 6
+              },
+              {
+                "generacion": 18,
+                "max": 95.4,
+                "promedio": 95.2,
+                "min": 94.8,
+                "diversidad": 6
+              },
+              {
+                "generacion": 19,
+                "max": 95.4,
+                "promedio": 95.1,
+                "min": 94.4,
+                "diversidad": 6
+              },
+              {
+                "generacion": 20,
+                "max": 95.4,
+                "promedio": 95.2,
+                "min": 94.4,
+                "diversidad": 5
+              }
+            ],
+            "mejor": 95.4,
+            "promedio_final": 95.2
+          },
+          "poblacional": {
+            "generaciones": [
+              {
+                "generacion": 0,
+                "max": 93.4,
+                "promedio": 41.4,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 1,
+                "max": 90.9,
+                "promedio": 31.5,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 2,
+                "max": 94.8,
+                "promedio": 52.1,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 3,
+                "max": 93.8,
+                "promedio": 40.2,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 4,
+                "max": 94.5,
+                "promedio": 60.3,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 5,
+                "max": 94.3,
+                "promedio": 72.0,
+                "min": 35.1,
+                "diversidad": 8
+              },
+              {
+                "generacion": 6,
+                "max": 95.4,
+                "promedio": 54.0,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 7,
+                "max": 95.0,
+                "promedio": 63.9,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 8,
+                "max": 94.1,
+                "promedio": 70.6,
+                "min": 17.6,
+                "diversidad": 7
+              },
+              {
+                "generacion": 9,
+                "max": 94.3,
+                "promedio": 76.8,
+                "min": 14.2,
+                "diversidad": 8
+              },
+              {
+                "generacion": 10,
+                "max": 94.9,
+                "promedio": 86.6,
+                "min": 37.1,
+                "diversidad": 8
+              },
+              {
+                "generacion": 11,
+                "max": 94.3,
+                "promedio": 67.6,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 12,
+                "max": 95.2,
+                "promedio": 74.6,
+                "min": 16.8,
+                "diversidad": 8
+              },
+              {
+                "generacion": 13,
+                "max": 94.8,
+                "promedio": 72.7,
+                "min": 37.2,
+                "diversidad": 8
+              },
+              {
+                "generacion": 14,
+                "max": 94.5,
+                "promedio": 65.5,
+                "min": 1.0,
+                "diversidad": 7
+              },
+              {
+                "generacion": 15,
+                "max": 93.8,
+                "promedio": 80.9,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 16,
+                "max": 95.4,
+                "promedio": 57.6,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 17,
+                "max": 95.2,
+                "promedio": 93.2,
+                "min": 90.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 18,
+                "max": 94.6,
+                "promedio": 64.9,
+                "min": 1.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 19,
+                "max": 94.0,
+                "promedio": 82.6,
+                "min": 16.0,
+                "diversidad": 8
+              },
+              {
+                "generacion": 20,
+                "max": 94.5,
+                "promedio": 82.1,
+                "min": 13.3,
+                "diversidad": 8
+              }
+            ],
+            "mejor": 94.5,
+            "promedio_final": 82.1
+          },
+          "semilla": 11
+        },
+        "plan": {
+          "cromosoma": "010000010010",
+          "tiempo_total_horas": 11.2,
+          "dias_estimados": 4,
+          "costo_total": 477,
+          "pasos": [
+            "antecedentes",
+            "medico",
+            "autoescuela",
+            "banco",
+            "revision",
+            "segip"
+          ],
+          "riesgo": {
+            "porcentaje": 22.5,
+            "nivel": "medio"
+          }
+        }
+      }
+    }
+  ]
+}
