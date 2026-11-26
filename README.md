@@ -13,6 +13,15 @@ exportable.
 > Tiempos, aranceles y requisitos son referenciales: confirme la normativa vigente en SEGIP
 > y Banco Unión antes de realizar el trámite.
 
+## Sitio publicado
+
+La versión pública (modo offline, sin backend) está publicada en GitHub Pages:
+
+**https://hernanlen.github.io/agente-inteligente/**
+
+El sitio se sirve desde la rama `gh-pages`, que contiene el `index.html` autocontenido generado
+por `npm run build:offline`. El código fuente completo está en la rama `main`.
+
 ---
 
 ## Contenido
