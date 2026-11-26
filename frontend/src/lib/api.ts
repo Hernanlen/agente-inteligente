@@ -17,6 +17,15 @@ export function apiEstaDisponible(): boolean {
 export async function detectarApi(): Promise<boolean> {
   if (deteccion) return deteccion
   deteccion = (async () => {
+    // En GitHub Pages o al abrir el archivo desde disco no hay backend: evitar
+    // una petición /api/salud que siempre terminaría en 404.
+    const soloFrontend =
+      !API_BASE &&
+      (window.location.protocol === 'file:' || window.location.hostname.endsWith('.github.io'))
+    if (soloFrontend) {
+      apiDisponible = false
+      return false
+    }
     try {
       const control = new AbortController()
       const temporizador = setTimeout(() => control.abort(), 1800)
